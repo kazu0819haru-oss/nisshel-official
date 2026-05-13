@@ -69,7 +69,7 @@ document.querySelectorAll('[data-video-id]').forEach((btn) => {
     const thumb = btn.querySelector('.video__thumb');
     if (!thumb) return;
     const iframe = document.createElement('iframe');
-    iframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
+    iframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&playsinline=1&rel=0`;
     iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
     iframe.allowFullscreen = true;
     iframe.title = btn.getAttribute('aria-label') || 'YouTube video';
